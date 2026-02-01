@@ -1,0 +1,4 @@
+# Test dependencies
+pytest
+moto[dynamodb]
+boto3
